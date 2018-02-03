@@ -48,3 +48,14 @@ http://www.adweek.com/digital/james-jorner-effective-inbound-marketing-guest-pos
 http://mediakix.com/2017/05/augmented-reality-social-media-trends-future/#gs.sIgUebA
 https://www.imore.com/best-ar-experiences-social-media-right-now
 https://marketinginsidergroup.com/social-media/using-augmented-reality-marketing/
+
+## Zenhub Plan
+### Milestones
+![](https://github.com/gani938/ASE-PROJECT/blob/master/documentation/milestones.PNG)
+
+### Iteration1
+![](https://github.com/gani938/ASE-PROJECT/blob/master/documentation/itr1usr1.PNG)
+
+### Iteration2
+![](https://github.com/gani938/ASE-PROJECT/blob/master/documentation/itr2usr2.PNG)
+
