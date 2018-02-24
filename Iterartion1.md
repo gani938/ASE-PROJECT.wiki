@@ -14,6 +14,13 @@ We are exploring the IBM machine learning APIS for object detection. In our case
 
 ## Testing
 
+1. Input: scan hiro marker
+   output: display phone in 3d
+   status: passed
+2. Input: scan kanji marker
+   output: display laptop in 3d
+   status: passed
+
 ## Implementation
 
 
@@ -55,6 +62,25 @@ Responsibility,Contribution and Time allocated.
 3.KUNISETTY SAI KRISHNA TEJA  did a  task  Integrate 3d objects phone and laptop by replacing with cube. He did the task for 16hrs.
 4.TONDEPU CHAITANYA SAILESH has did two tasks (i)Explore IBM object detection machine learning apis. (ii)wiki Document-iteration-1(s) -8.He has allocated 16hrs for contributing this two tasks.
 
+### zenhub screenshots
+
+![](https://github.com/gani938/ASE-PROJECT/blob/master/documentation/closed_tasks.PNG)
+
+![](https://github.com/gani938/ASE-PROJECT/blob/master/documentation/ir1_report.PNG)
+
+![](https://github.com/gani938/ASE-PROJECT/blob/master/documentation/ir1_task_summary.PNG)
+
+
+
+### Bibliography
+
+1.https://medium.com/arjs/augmented-reality-in-10-lines-of-html-4e193ea9fdbf
+2. https://code.tutsplus.com/tutorials/code-your-first-augmented-reality-app-with-arkit--cms-29705
+3. https://github.com/jeromeetienne/AR.js/blob/master/README.md
+4. https://aframe.io/blog/arjs/
+5. https://github.com/jeromeetienne/AR.js-docs
+6. https://www.omnivirt.com/blog/examples-effective-augmented-reality-ads/
+7. https://jeromeetienne.github.io/AR.js/
 
 
 
