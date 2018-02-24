@@ -32,6 +32,11 @@ Technologies and Libraries Used:
 NodeJs, AR.js, HTML,CSS,JS
 
 
+### Sample code:
+
+![](https://github.com/gani938/ASE-PROJECT/blob/master/documentation/itr1_code.PNG)
+
+
 ## Deployment
 
 Here we have used hiro marker to display 3d image of phone. Later this hiro marker will be replaced with physical phone. On scanning the physical phone, we display its accessories in 3d.
