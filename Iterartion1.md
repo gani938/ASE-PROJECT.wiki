@@ -8,7 +8,9 @@ We are exploring the IBM machine learning APIS for object detection. In our case
 
 
 
-## Design
+## Architechture Diagram
+
+![](https://github.com/gani938/ASE-PROJECT/blob/master/documentation/Architectural%20diagram.PNG)
 
 ## Testing
 
@@ -30,6 +32,7 @@ Here we have used hiro marker to display 3d image of phone. Later this hiro mark
 
 Here we have used kanji marker to display 3d image of laptop. Later this kanji marker will be replaced with physical laptop. On scanning the physical laptop, we display its accessories in 3d.
 ![](https://github.com/gani938/ASE-PROJECT/blob/master/documentation/laptop.png)
+
 
 
 
