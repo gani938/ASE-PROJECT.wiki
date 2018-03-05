@@ -62,19 +62,27 @@ User Stories:
 Description:  Allocated the first iteration work equally to the team member. Everyone in the team has actively 
  participated and did 25% of the project work for the iteration 1 which mounts to successful completion of it. 
  Responsibility,Contribution and Time allocated.
+
  1. MD USMAN GANI SYED has did the first 3 sub tasks in the iteration one i.e
- (i). Explore and find best suitable technologies, 
- (ii). Create a sample AR application with 3d object cube 
- (iii). Teach the learnings to team members . The time allocated for contributing this sub tasks is 24hrs.
- 2.VURADI MADHUKAR REDDY has did two tasks 
- (i). Develop a 3d objects for phone and laptop
- (ii). Prepare presentation for release. The time allocated for contributing this tasks is 20hrs
- 3.KUNISETTY SAI KRISHNA TEJA  did a  task  Integrate 3d objects phone and laptop by replacing with cube. 
+
+   1.   Explore and find best suitable technologies, 
+   2.   Create a sample AR application with 3d object cube 
+   3.   Teach the learnings to team members . The time allocated for contributing this sub tasks is 24hrs. 
+
+ 2. VURADI MADHUKAR REDDY has did two tasks 
+
+   1.  Develop a 3d objects for phone and laptop
+   2.  Prepare presentation for release. The time allocated for contributing this tasks is 20hrs
+
+ 3. KUNISETTY SAI KRISHNA TEJA  did a  task  Integrate 3d objects phone and laptop by replacing with cube. 
  He did the task for 16hrs.
- 4.TONDEPU CHAITANYA SAILESH has did two tasks 
- (i). Explore IBM object detection machine learning apis. 
- (ii). wiki Document-iteration-1(s) -8.
- He has allocated 16hrs for contributing this two tasks.
+
+ 4. TONDEPU CHAITANYA SAILESH has did two tasks 
+
+  1.   Explore IBM object detection machine learning apis. 
+  2.   wiki Document-iteration-1(s) -8.
+
+ He was allocated 16hrs for contributing this two tasks.
 
 ### zenhub screenshots
 
