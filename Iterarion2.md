@@ -93,7 +93,7 @@ We captured the frame from the camera and uploaded it to powerai vision api thro
 
 ### Responsibility (Task, Person) 
 	
-
+![](https://github.com/gani938/ASE-PROJECT/blob/master/documentation/tasks.PNG)
 
 ### Contribution
 
