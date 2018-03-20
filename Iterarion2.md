@@ -67,6 +67,8 @@ Device independent mobile friendly web application is developed using nodejs and
 
 ![](https://github.com/gani938/ASE-PROJECT/blob/master/documentation/output2_5.png)
 
+![](https://github.com/gani938/ASE-PROJECT/blob/master/documentation/output2_6.png)
+
 
 ## Project Management: 
 
