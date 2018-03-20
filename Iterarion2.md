@@ -5,6 +5,7 @@ The user should be able to scan the surrounding using his phone or laptop camera
 ### Specific Goal
 
 ### Zenhub issues
+![](https://github.com/gani938/ASE-PROJECT/blob/master/zenhub%20pictures/ase-project.PNG)
 
 ### Zenhub closed issues
 ![](https://github.com/gani938/ASE-PROJECT/blob/master/zenhub%20pictures/ase-project%20issues%20closed.PNG)
