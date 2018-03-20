@@ -41,15 +41,15 @@ ii.	artoolkit! -  augmented reality
 
 Every single application should be tested before the deployment to the server. Here, we will use Mocha as the test running framework, and Chai as the assertion library. User interface as well as functionality can be thoroughly tested. Media support detection, camera detection, multiple camera detection, image capture and upload, object detection, appropriate accessory display, navigation to ecommerce site are few of the subtasks that can be provided with unit tests.
 
-Example1: test.index.js
+###Example1: test.index.js
 ### sample code
 
 ![](https://github.com/gani938/ASE-PROJECT/blob/master/documentation/test1.PNG)
 
-Example2: rendering-test.js
+###Example2: rendering-test.js
 ### sample code
 
-![](https://github.com/gani938/ASE-PROJECT/blob/master/documentation/test2.png)
+![](![](https://github.com/gani938/ASE-PROJECT/blob/master/documentation/test2.PNG)
 
 ### Implementation 
 
