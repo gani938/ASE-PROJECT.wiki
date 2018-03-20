@@ -44,7 +44,7 @@ Every single application should be tested before the deployment to the server. H
 Example1: test.index.js
 ### sample code
 
-![](https://github.com/gani938/ASE-PROJECT/blob/master/documentation/test1.png)
+![](https://github.com/gani938/ASE-PROJECT/blob/master/documentation/test1.PNG)
 
 Example2: rendering-test.js
 ### sample code
