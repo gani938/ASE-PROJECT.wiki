@@ -11,7 +11,7 @@ The user should be able to scan the surrounding using his phone or laptop camera
 ![](https://github.com/gani938/ASE-PROJECT/blob/master/documentation/zenhub%20pictures/ase-project%20issues%20closed.PNG)
 
 ### Zenhub burndown chart
-![](https://github.com/gani938/ASE-PROJECT/blob/master/zenhub%20pictures/ase-project-burndown.PNG)
+![](https://github.com/gani938/ASE-PROJECT/blob/master/documentation/zenhub%20pictures/ase-project-burndown.PNG)
 
 ### Zenhub issuess after burndown
 ![](https://github.com/gani938/ASE-PROJECT/blob/master/documentation/zenhub%20pictures/ase-project%20issues.PNG)
