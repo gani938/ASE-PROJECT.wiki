@@ -14,7 +14,7 @@ The user should be able to scan the surrounding using his phone or laptop camera
 ![](https://github.com/gani938/ASE-PROJECT/blob/master/zenhub%20pictures/ase-project-burndown.PNG)
 
 ### Zenhub issuess after burndown
-![](https://github.com/gani938/ASE-PROJECT/blob/master/zenhub%20pictures/ase-project%20issues.PNG)
+![](https://github.com/gani938/ASE-PROJECT/blob/master/documentation/zenhub%20pictures/ase-project%20issues.PNG)
 
 Detect laptop or phone and Display their accessories.
 
