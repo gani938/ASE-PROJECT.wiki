@@ -4,6 +4,9 @@ The user should be able to scan the surrounding using his phone or laptop camera
 
 ### Specific Goal
 
+### Zenhub issues
+
+
 Detect laptop or phone and Display their accessories.
 
 ##  Existing Services/REST API  Used
