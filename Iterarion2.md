@@ -95,7 +95,7 @@ We captured the frame from the camera and uploaded it to powerai vision api thro
 
 ### Contribution
 
-![](https://github.com/gani938/ASE-PROJECT/blob/master/documentation/contribution_2.PNG)
+![](https://github.com/gani938/ASE-PROJECT/blob/master/documentation/contribution_itr2.PNG)
 
 
 ## Work to be completed 
