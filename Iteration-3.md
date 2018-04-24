@@ -70,6 +70,16 @@ once we click on the open camera option, the browser opens camera and scans the 
 
 ![](https://github.com/gani938/ASE-PROJECT/blob/master/documentation/itr3/2.png)
 
+After that the object, here phone will be detected and its corresponding accessories will be displayed
+
+![](https://github.com/gani938/ASE-PROJECT/blob/master/documentation/itr3/3.png)
+
+We are also displaying the recommended items. The UI screens of these recommended items are custom made. We make a rest call to amazon services and get the list of recommended items and their prices in the response. After that we add images and styles to that response and show in UI.
+
+
+![](https://github.com/gani938/ASE-PROJECT/blob/master/documentation/itr3/4.png)
+
+![](https://github.com/gani938/ASE-PROJECT/blob/master/documentation/itr3/5.png)
 
 
 ### Deployment Steps:
