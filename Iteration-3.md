@@ -81,6 +81,30 @@ We are also displaying the recommended items. The UI screens of these recommende
 
 ![](https://github.com/gani938/ASE-PROJECT/blob/master/documentation/itr3/5.png)
 
+Similarly for laptop also:
+
+![](https://github.com/gani938/ASE-PROJECT/blob/master/documentation/itr3/laptop/1.png)
+
+![](https://github.com/gani938/ASE-PROJECT/blob/master/documentation/itr3/laptop/2.png)
+
+![](https://github.com/gani938/ASE-PROJECT/blob/master/documentation/itr3/laptop/3.png)
+
+![](https://github.com/gani938/ASE-PROJECT/blob/master/documentation/itr3/laptop/4.png)
+
+![](https://github.com/gani938/ASE-PROJECT/blob/master/documentation/itr3/laptop/5.png)
+
+### Testing:
+
+We did 
+
+1. integratiion testing
+2. unit testing
+3. tested all the feature flows
+
+Object detection passed successfully
+amazon page redirection is success
+phone detection is success
+recommended objects are displayed successfully
 
 ### Deployment Steps:
 a. Machine Learning: ibm powervision api
