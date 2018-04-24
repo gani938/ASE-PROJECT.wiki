@@ -37,22 +37,17 @@ Iteration3
 
 3.Explore Webservices for recomended objects.
 
-
 4.Read accessories cost and display.
 
-
 5.Create account to use webservices.
-
 
 6.Display recomended items for the accessories of laptop
 
 7.Display recomended items for  the accessories of phone.
 
-
 8.Document the entire flow and missing gaps
 
 9.Integrate and test functionalities related to both phone and laptop.
-
 
 10.Document the project setup instructions.
 
@@ -75,7 +70,6 @@ b.Integrate and test functionalities related to both phone and laptop.
 
 c.Explore Webservices for recomended objects.
 
-
 2. MADHUKAR REDDY VURADI (LabId: 3-1) - 25% of work
 
 a.Activated links on 3D objects for Laptop
@@ -96,7 +90,6 @@ b.Host project on sever and test from android phone.
 
 
 c.Read accessories cost and display.
-
 
 4. SAI KRISHNA TEJA KUNISETTY (LabId: 3-2) - 25% of work
 
