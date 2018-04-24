@@ -261,6 +261,9 @@ Now Every single application should be tested before the deployment to the serve
 
 
 Implementation:
+
+
+
 We have developed a web application which will be hosted on a server. The client can access it from any browser either from laptop or phone and get the feel of our AR application. By developing a web application it becomes accessible to everyone instead of downloading and installing OS specific applications(like android/IOS). The user will open the application and scan objects using camera. If the scan results found any laptop/phone, then our application will recognize and show accessories for it.
 Now we activated links on 3d objects for both phone and laptops and explore the webservices to read the accessory cost and display. Then we create an account to use web service and display the recommended items for the accessories of phone and laptops integrate and test functionalities related to both phone and laptop.
 
