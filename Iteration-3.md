@@ -11,3 +11,8 @@ Issues of increment-3
 
 
 ![](https://github.com/gani938/ASE-PROJECT/blob/master/documentation/zenhub%20pictures/inc-3.PNG)
+
+
+Burndown chart for the above issues
+
+![](https://github.com/gani938/ASE-PROJECT/blob/master/documentation/zenhub%20pictures/inc-4.PNG)
