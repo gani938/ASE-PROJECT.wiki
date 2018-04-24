@@ -53,6 +53,25 @@ The same api is used to search for the recommended items for both phone and lapt
 
 ![](https://github.com/gani938/ASE-PROJECT/blob/master/documentation/seq_2.png)
 
+
+### Implementation:
+
+Host the product on the server and the home screen menu options looks like this on the side bar
+
+![](https://github.com/gani938/ASE-PROJECT/blob/master/documentation/itr3/00.png)
+
+The home screen looks like this. We have cleaned the html page and now it looks better.
+
+![](https://github.com/gani938/ASE-PROJECT/blob/master/documentation/itr3/11.png)
+
+once we click on the open camera option, the browser opens camera and scans the objects
+
+![](https://github.com/gani938/ASE-PROJECT/blob/master/documentation/itr3/1.png)
+
+![](https://github.com/gani938/ASE-PROJECT/blob/master/documentation/itr3/2.png)
+
+
+
 ### Deployment Steps:
 a. Machine Learning: ibm powervision api
 
