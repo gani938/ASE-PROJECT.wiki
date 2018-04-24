@@ -250,6 +250,40 @@ b.Host project on sever and test from android phone.
 c.Document the entire flow and missing gaps
 
 
+TESTING:
+
+
+In the Augmented Reality Advertisement,Firstly we run an application on laptop by using camera and then we scanned the Hiro marker.By using this our team developed a code for our project to display the 3D objects in a mobile.We successfully executed the code and now we have to test it by opening our mobile camera.Now, we integrated the code into mobile and opened the mobile camera. we tested scanning the Hiro marker in the mobile camera and we get the 3D object as a mobile shape. 
+
+Now Every single application should be tested before the deployment to the server. Here, we will use Mocha as the test running framework, and Chai as the assertion library. User interface as well as functionality can be thoroughly tested. Media support detection, camera detection, multiple camera detection, image capture and upload, object detection, appropriate accessory display, navigation to ecommerce site are few of the subtasks that can be provided with unit tests.
+
+
+
+
+Implementation:
+We have developed a web application which will be hosted on a server. The client can access it from any browser either from laptop or phone and get the feel of our AR application. By developing a web application it becomes accessible to everyone instead of downloading and installing OS specific applications(like android/IOS). The user will open the application and scan objects using camera. If the scan results found any laptop/phone, then our application will recognize and show accessories for it.
+Now we activated links on 3d objects for both phone and laptops and explore the webservices to read the accessory cost and display. Then we create an account to use web service and display the recommended items for the accessories of phone and laptops integrate and test functionalities related to both phone and laptop.
+
+
+
+
+PROJECT MANAGEMENT
+ 
+Description:-
+
+Web
+
+We used AR.js to build the initial code base necessary for presenting different accessories relative to the product.
+
+API
+We chose the IBM PowerAI Vision API for object detection in our project as it gives us scope to experience the typical work flow of machine learning i.e preprocessing dataset, training, validation and predicting.
+We captured the frame from the camera and uploaded it to power AI vision API through nodejs site. We are able to receive json output and parse it.
+We have made cosmetic changes for better UI.
+
+ 
+
+
+
 
 
 
