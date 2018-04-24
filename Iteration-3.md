@@ -8,3 +8,6 @@ Issues of increment-3
 
 
 ![](https://github.com/gani938/ASE-PROJECT/blob/master/documentation/zenhub%20pictures/inc-2.PNG)
+
+
+![](https://github.com/gani938/ASE-PROJECT/blob/master/documentation/zenhub%20pictures/inc-3.PNG)
