@@ -317,6 +317,11 @@ We chose the IBM PowerAI Vision API for object detection in our project as it gi
 We captured the frame from the camera and uploaded it to power AI vision API through nodejs site. We are able to receive json output and parse it.
 We have made cosmetic changes for better UI.
 
+
+Bibliography
+
+
+1.https://medium.com/arjs/augmented-reality-in-10-lines-of-html-4e193ea9fdbf 2. https://code.tutsplus.com/tutorials/code-your-first-augmented-reality-app-with-arkit--cms-29705 3. https://github.com/jeromeetienne/AR.js/blob/master/README.md 4. https://aframe.io/blog/arjs/ 5. https://github.com/jeromeetienne/AR.js-docs 6. https://www.omnivirt.com/blog/examples-effective-augmented-reality-ads/ 7. https://jeromeetienne.github.io/AR.js/
  
 
 
