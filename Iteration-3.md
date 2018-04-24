@@ -85,9 +85,13 @@ Similarly for laptop also:
 
 ![](https://github.com/gani938/ASE-PROJECT/blob/master/documentation/itr3/laptop/1.png)
 
+on clicking battery 3d image, its redirected to amazon page for purchase
+
 ![](https://github.com/gani938/ASE-PROJECT/blob/master/documentation/itr3/laptop/2.png)
 
 ![](https://github.com/gani938/ASE-PROJECT/blob/master/documentation/itr3/laptop/3.png)
+
+on clicking laptop bag 3d image, its redirected to amazon page for purchase
 
 ![](https://github.com/gani938/ASE-PROJECT/blob/master/documentation/itr3/laptop/4.png)
 
