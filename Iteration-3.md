@@ -53,6 +53,80 @@ The same api is used to search for the recommended items for both phone and lapt
 
 ![](https://github.com/gani938/ASE-PROJECT/blob/master/documentation/seq_2.png)
 
+### Deployment Steps:
+a. Machine Learning: ibm powervision api
+
+Subscribe for ibm powervision api.
+IBM PowerAI Vision provides tools and interfaces for 
+business analysts, subject matter experts, and developers 
+without any skill in deep learning technologies to 
+begin using deep learning. The tools assist user to 
+focus on rapidly identifying datasets, labeling them, 
+and building models for inference.
+
+https://developer.ibm.com/linuxonpower/deep-learning-powerai/try-powerai/
+
+IBM uses tensorflow for object detection.
+TensorFlow is an open-source software library for dataflow 
+programming across a range of tasks. It is a symbolic math library, 
+and is also used for machine learning applications such as neural networks.
+
+
+b. Augmented Reality - AR.js - for the Web
+
+AR.js is a solution for efficiently doing augmented reality on the web.
+
+https://github.com/jeromeetienne/ar.js
+
+c. Nodejs: 
+
+Node.js is a JavaScript runtime built on Chrome's V8 JavaScript engine. 
+Node.js uses an event-driven, non-blocking I/O model that makes it 
+lightweight and efficient. 
+
+https://nodejs.org/en/download/
+
+Node.js' package ecosystem, npm is used to install 
+the dependencies such as 
+
+https://docs.npmjs.com/getting-started/installing-node
+
+	"dotenv": "^4.0.0",
+    "express": "4.16.2",
+    "metrics-tracker-client": "^0.2.3",
+	"request": "2.83.0"
+	
+	
+https support	
+
+d. JQuery: javascript framework
+
+e. bootstrap: responsive web design
+
+f. openssl: digital certificates for https support - must for mobile web access.
+
+The two files you need are a PEM encoded SSL certificate and private key. 
+PEM encoded certs and keys are Base64 encoded text with start/end delimiters 
+that look like -----BEGIN RSA PRIVATE KEY----- or similar.
+
+To create an SSL certificate you first need to generate a 
+private key and a certificate signing request, or CSR 
+(which also contains your public key).You can do this in a variety of ways, 
+but here's how in OpenSSL.
+
+openssl req -newkey rsa:2048 -new -nodes -keyout key.pem -out csr.pem
+
+This will cause you to enter an interactive prompt to generate a 
+2048-bit RSA private key and a CSR that has all the information 
+you choose to enter at the prompts. 
+(Note: Common Name is where you'll want to put the domain name 
+you'll be using to access your site.) Once you've done this you would 
+normally submit this CSR to a trusted certificate authority and 
+once they've validated your request you would receive a certificate.
+
+g. amazon api
+
+
 # Zenhub report:
 
 ### Issues of increment-3
