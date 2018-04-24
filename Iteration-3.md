@@ -16,3 +16,6 @@ Issues of increment-3
 Burndown chart for the above issues
 
 ![](https://github.com/gani938/ASE-PROJECT/blob/master/documentation/zenhub%20pictures/inc-4.PNG)
+
+
+![](https://github.com/gani938/ASE-PROJECT/blob/master/documentation/zenhub%20pictures/inc-5.PNG)
